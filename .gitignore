@@ -1,0 +1,16 @@
+# Runtime files of 1C databases
+*.1CD
+*.1CL
+*.cfl
+*.lck
+1Cv8Log/
+1Cv8Temp/
+1Cv8JobScheduler/
+# Local IIS publication
+rest/publication/
+rest/publication-setup.log
+# Editor temporary files
+~$*
+*.tmp
+.DS_Store
+Thumbs.db

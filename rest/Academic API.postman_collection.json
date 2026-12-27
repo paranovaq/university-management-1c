@@ -1,0 +1,114 @@
+{
+  "info": {
+    "name": "Учебный учёт — REST API v1",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://127.0.0.1:8099/coursework/hs/academic/v1"
+    },
+    {
+      "key": "username",
+      "value": "Администратор"
+    },
+    {
+      "key": "password",
+      "value": ""
+    },
+    {
+      "key": "makeupId",
+      "value": ""
+    }
+  ],
+  "auth": {
+    "type": "basic",
+    "basic": [
+      {
+        "key": "username",
+        "value": "{{username}}",
+        "type": "string"
+      },
+      {
+        "key": "password",
+        "value": "{{password}}",
+        "type": "string"
+      }
+    ]
+  },
+  "item": [
+    {
+      "name": "Статус",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/status"
+      }
+    },
+    {
+      "name": "Группы",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/groups"
+      }
+    },
+    {
+      "name": "Дисциплины",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/disciplines"
+      }
+    },
+    {
+      "name": "Студенты",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/students"
+      }
+    },
+    {
+      "name": "Учебный план",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/curriculum"
+      }
+    },
+    {
+      "name": "Задолженности",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/debts"
+      }
+    },
+    {
+      "name": "Отработки",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/makeups"
+      }
+    },
+    {
+      "name": "Отработка по UUID",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/makeups/{{makeupId}}"
+      }
+    },
+    {
+      "name": "Создать отработку — заменить UUID (изменяет базу)",
+      "request": {
+        "method": "POST",
+        "url": "{{baseUrl}}/makeups",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"date\": \"2026-12-21\",\n  \"groupId\": \"<UUID из GET groups>\",\n  \"disciplineId\": \"<UUID дисциплины>\",\n  \"teacherId\": \"<UUID из GET curriculum>\",\n  \"topic\": \"Отработка через REST\",\n  \"students\": [\n    {\n      \"studentId\": \"<UUID студента>\",\n      \"hours\": 0.5\n    }\n  ]\n}"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+PASS Администратор GET status = 200 (actual 200)
+PASS Администратор GET groups = 200 (actual 200)
+PASS Администратор GET disciplines = 200 (actual 200)
+PASS Администратор GET students = 200 (actual 200)
+PASS Администратор GET curriculum = 200 (actual 200)
+PASS Администратор GET debts = 200 (actual 200)
+PASS Администратор GET makeups = 200 (actual 200)
+PASS Ларпенко Михаил Евгеньевич GET status = 200 (actual 200)
+PASS Ларпенко Михаил Евгеньевич GET groups = 200 (actual 200)
+PASS Ларпенко Михаил Евгеньевич GET disciplines = 200 (actual 200)
+PASS Ларпенко Михаил Евгеньевич GET students = 200 (actual 200)
+PASS Ларпенко Михаил Евгеньевич GET curriculum = 200 (actual 200)
+PASS Ларпенко Михаил Евгеньевич GET debts = 200 (actual 200)
+PASS Ларпенко Михаил Евгеньевич GET makeups = 200 (actual 200)
+PASS Пантюхов Михаил Александрович GET status = 200 (actual 200)
+PASS Пантюхов Михаил Александрович GET groups = 200 (actual 200)
+PASS Пантюхов Михаил Александрович GET disciplines = 200 (actual 200)
+PASS Пантюхов Михаил Александрович GET students = 200 (actual 200)
+PASS Пантюхов Михаил Александрович GET curriculum = 200 (actual 200)
+PASS Пантюхов Михаил Александрович GET debts = 200 (actual 200)
+PASS Пантюхов Михаил Александрович GET makeups = 403 (actual 403)
+PASS Anonymous rejected 401
+PASS Student sees only own card
+PASS Student sees only own debt
+PASS Bad group UUID = 400
+PASS Bad student UUID = 400
+PASS Bad makeup UUID = 400
+PASS Unknown makeup = 404
+PASS Read existing makeup detail
+PASS Student cannot POST = 403
+PASS Malformed JSON = 400
+PASS Wrong content type = 415
+PASS Missing required fields = 400
+PASS Invalid calendar date = 400
+PASS Zero hours = 400
+PASS Excess debt = 422 (actual 422, {
+"error": {
+"code": "validation_error",
+"message": "Недостаточно часов задолженности у студента Петров Петр Петрович. Проверьте дату и последующие отработки"
+}
+})
+PASS Duplicate student = 422
+PASS Teacher creates posted makeup = 201 (actual 201, {
+"id": "1a0298ba-fcbe-11f1-827b-a4b1c1131b0e",
+"number": "000000002",
+"date": "2026-12-21",
+"groupId": "9fa63c88-c603-11f1-9d9c-7c10c98709c5",
+"disciplineId": "7807804f-c604-11f1-9d9c-7c10c98709c5",
+"teacherId": "7807804e-c604-11f1-9d9c-7c10c98709c5",
+"topic": "REST integration check",
+"posted": true,
+"students": [
+{
+"studentId": "c89d0244-c60d-11f1-9d9c-7c10c98709c5",
+"studentName": "Петров Петр Петрович",
+"hours": 0.5,
+"comment": "API check"
+}
+]
+})
+PASS Created makeup is posted
+PASS GET created makeup
+PASS Debt reduced by exactly 0.5 hours

@@ -1,0 +1,162 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.8">
+	<AutoTime>CurrentOrLast</AutoTime>
+	<UsePostingMode>Auto</UsePostingMode>
+	<RepostOnWrite>true</RepostOnWrite>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<ChildItems>
+		<InputField name="Номер" id="1">
+			<DataPath>Объект.Number</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="НомерКонтекстноеМеню" id="2"/>
+			<ExtendedTooltip name="НомерРасширеннаяПодсказка" id="3"/>
+		</InputField>
+		<InputField name="Дата" id="4">
+			<DataPath>Объект.Date</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="ДатаКонтекстноеМеню" id="5"/>
+			<ExtendedTooltip name="ДатаРасширеннаяПодсказка" id="6"/>
+		</InputField>
+		<InputField name="ДатаЗанятия" id="7">
+			<DataPath>Объект.ДатаЗанятия</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="ДатаЗанятияКонтекстноеМеню" id="8"/>
+			<ExtendedTooltip name="ДатаЗанятияРасширеннаяПодсказка" id="9"/>
+		</InputField>
+		<InputField name="НомерПары" id="10">
+			<DataPath>Объект.НомерПары</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="НомерПарыКонтекстноеМеню" id="11"/>
+			<ExtendedTooltip name="НомерПарыРасширеннаяПодсказка" id="12"/>
+		</InputField>
+		<InputField name="Группа" id="13">
+			<DataPath>Объект.Группа</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="ГруппаКонтекстноеМеню" id="14"/>
+			<ExtendedTooltip name="ГруппаРасширеннаяПодсказка" id="15"/>
+			<Events>
+				<Event name="OnChange">ГруппаПриИзменении</Event>
+			</Events>
+		</InputField>
+		<InputField name="Дисциплина" id="16">
+			<DataPath>Объект.Дисциплина</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="ДисциплинаКонтекстноеМеню" id="17"/>
+			<ExtendedTooltip name="ДисциплинаРасширеннаяПодсказка" id="18"/>
+			<Events>
+				<Event name="OnChange">ДисциплинаПриИзменении</Event>
+			</Events>
+		</InputField>
+		<InputField name="Преподаватель" id="19">
+			<DataPath>Объект.Преподаватель</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="ПреподавательКонтекстноеМеню" id="20"/>
+			<ExtendedTooltip name="ПреподавательРасширеннаяПодсказка" id="21"/>
+		</InputField>
+		<InputField name="ВидЗанятия" id="22">
+			<DataPath>Объект.ВидЗанятия</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="ВидЗанятияКонтекстноеМеню" id="23"/>
+			<ExtendedTooltip name="ВидЗанятияРасширеннаяПодсказка" id="24"/>
+			<Events>
+				<Event name="OnChange">ВидЗанятияПриИзменении</Event>
+			</Events>
+		</InputField>
+		<InputField name="Тема" id="25">
+			<DataPath>Объект.Тема</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="ТемаКонтекстноеМеню" id="26"/>
+			<ExtendedTooltip name="ТемаРасширеннаяПодсказка" id="27"/>
+		</InputField>
+		<Table name="Студенты" id="28">
+			<Representation>List</Representation>
+			<AutoInsertNewRow>true</AutoInsertNewRow>
+			<EnableStartDrag>true</EnableStartDrag>
+			<EnableDrag>true</EnableDrag>
+			<DataPath>Объект.Студенты</DataPath>
+			<RowFilter xsi:nil="true"/>
+			<ContextMenu name="СтудентыКонтекстноеМеню" id="29"/>
+			<AutoCommandBar name="СтудентыКоманднаяПанель" id="30"/>
+			<ExtendedTooltip name="СтудентыРасширеннаяПодсказка" id="31"/>
+			<SearchStringAddition name="СтудентыСтрокаПоиска" id="32">
+				<AdditionSource>
+					<Item>Студенты</Item>
+					<Type>SearchStringRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="СтудентыСтрокаПоискаКонтекстноеМеню" id="33"/>
+				<ExtendedTooltip name="СтудентыСтрокаПоискаРасширеннаяПодсказка" id="34"/>
+			</SearchStringAddition>
+			<ViewStatusAddition name="СтудентыСостояниеПросмотра" id="35">
+				<AdditionSource>
+					<Item>Студенты</Item>
+					<Type>ViewStatusRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="СтудентыСостояниеПросмотраКонтекстноеМеню" id="36"/>
+				<ExtendedTooltip name="СтудентыСостояниеПросмотраРасширеннаяПодсказка" id="37"/>
+			</ViewStatusAddition>
+			<SearchControlAddition name="СтудентыУправлениеПоиском" id="38">
+				<AdditionSource>
+					<Item>Студенты</Item>
+					<Type>SearchControl</Type>
+				</AdditionSource>
+				<ContextMenu name="СтудентыУправлениеПоискомКонтекстноеМеню" id="39"/>
+				<ExtendedTooltip name="СтудентыУправлениеПоискомРасширеннаяПодсказка" id="40"/>
+			</SearchControlAddition>
+			<ChildItems>
+				<LabelField name="СтудентыНомерСтроки" id="41">
+					<DataPath>Объект.Студенты.LineNumber</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="СтудентыНомерСтрокиКонтекстноеМеню" id="42"/>
+					<ExtendedTooltip name="СтудентыНомерСтрокиРасширеннаяПодсказка" id="43"/>
+				</LabelField>
+				<InputField name="СтудентыСтудент" id="44">
+					<DataPath>Объект.Студенты.Студент</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ChoiceParameterLinks>
+						<xr:Link>
+							<xr:Name>Отбор.Группа</xr:Name>
+							<xr:DataPath xsi:type="xs:string">Объект.Группа</xr:DataPath>
+							<xr:ValueChange>Clear</xr:ValueChange>
+						</xr:Link>
+					</ChoiceParameterLinks>
+					<ContextMenu name="СтудентыСтудентКонтекстноеМеню" id="45"/>
+					<ExtendedTooltip name="СтудентыСтудентРасширеннаяПодсказка" id="46"/>
+				</InputField>
+				<CheckBoxField name="СтудентыПрисутствие" id="47">
+					<DataPath>Объект.Студенты.Присутствие</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<CheckBoxType>Auto</CheckBoxType>
+					<ContextMenu name="СтудентыПрисутствиеКонтекстноеМеню" id="48"/>
+					<ExtendedTooltip name="СтудентыПрисутствиеРасширеннаяПодсказка" id="49"/>
+				</CheckBoxField>
+				<InputField name="СтудентыОценка" id="50">
+					<DataPath>Объект.Студенты.Оценка</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="СтудентыОценкаКонтекстноеМеню" id="51"/>
+					<ExtendedTooltip name="СтудентыОценкаРасширеннаяПодсказка" id="52"/>
+					<Events>
+						<Event name="OnChange">СтудентыОценкаПриИзменении</Event>
+					</Events>
+				</InputField>
+				<InputField name="СтудентыКомментарий" id="53">
+					<DataPath>Объект.Студенты.Комментарий</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="СтудентыКомментарийКонтекстноеМеню" id="54"/>
+					<ExtendedTooltip name="СтудентыКомментарийРасширеннаяПодсказка" id="55"/>
+				</InputField>
+			</ChildItems>
+		</Table>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DocumentObject.Занятие</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+			<UseAlways>
+				<Field>Объект.RegisterRecords</Field>
+			</UseAlways>
+		</Attribute>
+	</Attributes>
+</Form>

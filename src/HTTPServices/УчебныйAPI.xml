@@ -1,0 +1,181 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.8">
+	<HTTPService uuid="9018fe7e-a50a-4a68-bced-f9b6249a931f">
+		<Properties>
+			<Name>УчебныйAPI</Name>
+			<Synonym>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>REST API учебного учёта</v8:content>
+				</v8:item>
+			</Synonym>
+			<Comment/>
+			<RootURL>academic</RootURL>
+			<ReuseSessions>DontUse</ReuseSessions>
+			<SessionMaxAge>20</SessionMaxAge>
+		</Properties>
+		<ChildObjects>
+			<URLTemplate uuid="33219c23-b5f7-45fe-89a3-5eca4a50fdd3">
+				<Properties>
+					<Name>Статус</Name>
+					<Synonym/>
+					<Comment/>
+					<Template>/v1/status</Template>
+				</Properties>
+				<ChildObjects>
+					<Method uuid="89b73955-6fdc-45ad-9ba6-f9ed937b62b8">
+						<Properties>
+							<Name>Статус</Name>
+							<Synonym/>
+							<Comment/>
+							<HTTPMethod>GET</HTTPMethod>
+							<Handler>Статус</Handler>
+						</Properties>
+					</Method>
+				</ChildObjects>
+			</URLTemplate>
+			<URLTemplate uuid="38a9976f-188f-4d95-bb2a-873eed0e2c89">
+				<Properties>
+					<Name>Группы</Name>
+					<Synonym/>
+					<Comment/>
+					<Template>/v1/groups</Template>
+				</Properties>
+				<ChildObjects>
+					<Method uuid="26144a99-5ac8-43bd-9324-ce210ea597f1">
+						<Properties>
+							<Name>Группы</Name>
+							<Synonym/>
+							<Comment/>
+							<HTTPMethod>GET</HTTPMethod>
+							<Handler>Группы</Handler>
+						</Properties>
+					</Method>
+				</ChildObjects>
+			</URLTemplate>
+			<URLTemplate uuid="319782a7-1cfb-4c4b-9816-bf854a0c6303">
+				<Properties>
+					<Name>Дисциплины</Name>
+					<Synonym/>
+					<Comment/>
+					<Template>/v1/disciplines</Template>
+				</Properties>
+				<ChildObjects>
+					<Method uuid="579878ba-bd4f-44fc-b79c-df1e66e43ce2">
+						<Properties>
+							<Name>Дисциплины</Name>
+							<Synonym/>
+							<Comment/>
+							<HTTPMethod>GET</HTTPMethod>
+							<Handler>Дисциплины</Handler>
+						</Properties>
+					</Method>
+				</ChildObjects>
+			</URLTemplate>
+			<URLTemplate uuid="5c6b0722-1bc4-49e6-a23f-71b9c2805bd1">
+				<Properties>
+					<Name>Студенты</Name>
+					<Synonym/>
+					<Comment/>
+					<Template>/v1/students</Template>
+				</Properties>
+				<ChildObjects>
+					<Method uuid="511c7623-b03b-4f37-953b-f5867dbb1aad">
+						<Properties>
+							<Name>Студенты</Name>
+							<Synonym/>
+							<Comment/>
+							<HTTPMethod>GET</HTTPMethod>
+							<Handler>Студенты</Handler>
+						</Properties>
+					</Method>
+				</ChildObjects>
+			</URLTemplate>
+			<URLTemplate uuid="f7b95016-7b09-47b3-b064-ee276fbf57ae">
+				<Properties>
+					<Name>План</Name>
+					<Synonym/>
+					<Comment/>
+					<Template>/v1/curriculum</Template>
+				</Properties>
+				<ChildObjects>
+					<Method uuid="3b6cf7d8-80f7-41ba-8e69-17e9ba1bbade">
+						<Properties>
+							<Name>План</Name>
+							<Synonym/>
+							<Comment/>
+							<HTTPMethod>GET</HTTPMethod>
+							<Handler>План</Handler>
+						</Properties>
+					</Method>
+				</ChildObjects>
+			</URLTemplate>
+			<URLTemplate uuid="9e6b6505-730a-4134-8a4e-7ff6a6c1925b">
+				<Properties>
+					<Name>Долги</Name>
+					<Synonym/>
+					<Comment/>
+					<Template>/v1/debts</Template>
+				</Properties>
+				<ChildObjects>
+					<Method uuid="6f85d790-b3e3-4149-a9b9-b31e7475b09e">
+						<Properties>
+							<Name>Долги</Name>
+							<Synonym/>
+							<Comment/>
+							<HTTPMethod>GET</HTTPMethod>
+							<Handler>Долги</Handler>
+						</Properties>
+					</Method>
+				</ChildObjects>
+			</URLTemplate>
+			<URLTemplate uuid="7caf35a4-253f-483d-b89d-be99d15a566a">
+				<Properties>
+					<Name>Отработки</Name>
+					<Synonym/>
+					<Comment/>
+					<Template>/v1/makeups</Template>
+				</Properties>
+				<ChildObjects>
+					<Method uuid="0a5e342c-3028-4b65-917b-d3e540d5aa79">
+						<Properties>
+							<Name>Отработки</Name>
+							<Synonym/>
+							<Comment/>
+							<HTTPMethod>GET</HTTPMethod>
+							<Handler>Отработки</Handler>
+						</Properties>
+					</Method>
+					<Method uuid="804872c9-d9b5-412a-85d5-0ca007d9b8eb">
+						<Properties>
+							<Name>СоздатьОтработку</Name>
+							<Synonym/>
+							<Comment/>
+							<HTTPMethod>POST</HTTPMethod>
+							<Handler>СоздатьОтработку</Handler>
+						</Properties>
+					</Method>
+				</ChildObjects>
+			</URLTemplate>
+			<URLTemplate uuid="6a6794fc-b91b-4969-b766-28e37fa383d0">
+				<Properties>
+					<Name>Отработка</Name>
+					<Synonym/>
+					<Comment/>
+					<Template>/v1/makeups/{id}</Template>
+				</Properties>
+				<ChildObjects>
+					<Method uuid="919ba757-2996-4817-9a40-e5a68c2be4f6">
+						<Properties>
+							<Name>Отработка</Name>
+							<Synonym/>
+							<Comment/>
+							<HTTPMethod>GET</HTTPMethod>
+							<Handler>Отработка</Handler>
+						</Properties>
+					</Method>
+				</ChildObjects>
+			</URLTemplate>
+		</ChildObjects>
+	</HTTPService>
+</MetaDataObject>
